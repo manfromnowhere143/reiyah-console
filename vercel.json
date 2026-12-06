@@ -80,6 +80,38 @@
           "value": "public, max-age=86400, stale-while-revalidate=604800"
         }
       ]
+    },
+    {
+      "source": "/(.*)",
+      "missing": [
+        {
+          "type": "host",
+          "value": "reiyah.danielwahnich.dev"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/research/index.html",
+      "destination": "/research/",
+      "permanent": true
+    },
+    {
+      "source": "/research",
+      "destination": "/research/",
+      "permanent": true
     }
   ]
 }

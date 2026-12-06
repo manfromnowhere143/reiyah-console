@@ -126,6 +126,7 @@ export function Harbor({
         <div className="eyebrow">HARBOR / Evidence instrument</div>
         <h1>The evidence behind the decision.</h1>
         <p>Observation. Belief. Decision. Consequence.</p>
+        <a className="harbor-research-link" href="/research/">Research and evidence</a>
       </header>
       <button
         ref={trigger}
