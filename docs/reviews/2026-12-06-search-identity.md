@@ -17,3 +17,23 @@ Verification before commit:
 Publication must use this repository's verified existing Vercel project and an exact clean commit. Stage without alias promotion, verify source metadata and served bytes, then assign only the existing aliases. Re-read production, submit the revised sitemap once through the authorized Search Console domain property and retain receipts privately. Compare 7/28/90-day observations without attributing ranking changes causally.
 
 Rollback: restore the previously retained deployment `dpl_8URb2aZXaS1pSp1wgycpdJa6Z6s5` to the same aliases. A revert of this commit restores the former source. Neither action changes the research engine or evidence editions.
+
+## Publication and restart recovery
+
+The deployed application is exact commit
+`364e1773e98f9512e2523f727ba48554e09d1fad`, deployment
+`dpl_CrwtwfGJC3ewjG8LsPg44te2nwMk`. The interrupted session assigned the canonical
+alias before a machine restart. Recovery reconciled all three existing aliases
+against that same READY deployment. Both public addresses match the reviewed
+home, research and sitemap bytes; the generated project alias retains Vercel's
+existing authentication protection. The canonical deployment also passed ten
+file comparisons and four routing checks. No access protection was disabled.
+
+The official Search Console API accepted one sitemap submission (HTTP 204).
+Its processing state is pending. URL Inspection still reports the homepage
+indexed with the expected canonical and the new research URL unknown. These
+are stored indexing observations, not a live-test result or ranking improvement.
+Raw account responses, source/alias receipts and hashes remain in the private
+owner-controlled recovery record. This documentation commit is not a second
+application deployment. Physical-device accessibility and field CWV remain
+unverified, as recorded above.
